@@ -6,7 +6,7 @@
   <title>Kwaku Twimasi | Home</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -20,7 +20,7 @@
         <li><a href="contact.html">Contact</a></li>
       </ul>
       <div class="nav-buttons">
-        <button class="theme-toggle" id="theme-toggle" aria-label="Switch to dark mode">Dark</button>
+        <button class="theme-toggle" id="theme-toggle" aria-label="Switch to dark mode">🌙</button>
         <button class="menu-toggle" id="menu-toggle" aria-label="Open menu">&#9776;</button>
       </div>
     </nav>
@@ -29,17 +29,19 @@
   <main>
     <section class="hero">
       <div class="hero-text">
+        <p class="hero-greeting">Hello there, I'm</p>
         <h1>Kwaku Twimasi</h1>
-        <p class="hero-nickname">Most people call me KT.</p>
+        <p class="hero-nickname">but you can call me KT</p>
+        <p class="hero-role">A <span>computer engineering student</span></p>
         <p>
-          First-year Computer Engineering student at KNUST in Kumasi. I built
-          the website for the Ashanti Regional SRC, I've programmed robots with
-          Arduino, LEGO and VEX kits, and next I'm learning machine learning
-          for a Wi-Fi sensing project.
+          I'm a first-year Computer Engineering student at KNUST in Kumasi,
+          Ghana. I'm curious by nature and I love exploring new ideas and new
+          fields. This site is where I keep the websites, games and robots I
+          build while I learn.
         </p>
         <div class="hero-buttons">
-          <a href="projects.html" class="btn">See what I've built</a>
-          <a href="contact.html" class="btn btn-outline">Send me a message</a>
+          <a href="projects.html" class="btn">See my projects</a>
+          <a href="contact.html" class="btn btn-outline">Get in touch</a>
         </div>
       </div>
       <div class="hero-image">
@@ -47,28 +49,38 @@
       </div>
     </section>
 
-    <section class="now">
-      <h2>Right now</h2>
-      <p class="now-date">December 2026</p>
-      <ul class="now-list">
-        <li>Planning ESP32 Peekaboo with my team: finding where someone is in a room from how they disturb the Wi-Fi signal.</li>
-        <li>Learning machine learning so we can actually build it.</li>
-        <li>Getting through first year at KNUST. This site is my web design capstone.</li>
-        <li>Getting back into gaming after about three years away.</li>
-      </ul>
+    <section class="highlights">
+      <h2>What I'm up to</h2>
+      <div class="card-grid">
+        <div class="card">
+          <div class="card-icon" aria-hidden="true">💻</div>
+          <h3>Learning</h3>
+          <p>Getting better at JavaScript and Python, and taking my first steps into AI and machine learning.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon" aria-hidden="true">🔧</div>
+          <h3>Building</h3>
+          <p>Programming robots with the robotics club and keeping the ARSRC website running.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon" aria-hidden="true">🎯</div>
+          <h3>Next goal</h3>
+          <p>Start machine learning through my next big project, ESP32 Peekaboo, which senses people through walls using Wi-Fi.</p>
+        </div>
+      </div>
     </section>
 
     <section class="featured">
       <div class="section-header">
         <h2>Featured projects</h2>
-        <a href="projects.html">All projects</a>
+        <a href="projects.html">See all projects &rarr;</a>
       </div>
       <div class="card-grid">
         <article class="card project-card">
-          <img src="images/projects/arsrc.jpg" alt="project image" width="400" height="250">
+          <img src="images/projects/arsrc.svg" alt="project image" width="400" height="250">
           <div class="project-info">
             <h3>ARSRC Website</h3>
-            <p>The website of the Ashanti Regional Students' Representative Council. I built it, and it's live at ashsrc.org.</p>
+            <p>The official website of the Ashanti Regional Student Representative Council. It is live and used by students across the region.</p>
             <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
           </div>
         </article>
@@ -76,7 +88,7 @@
           <img src="images/projects/alien.svg" alt="project image" width="400" height="250">
           <div class="project-info">
             <h3>Alien Game</h3>
-            <p>A game where you shoot down a fleet of aliens before they reach you. It's finished and on my GitHub.</p>
+            <p>A finished game where you fight off a fleet of aliens. Building it taught me game loops, collisions and keeping score.</p>
             <ul class="tags"><li>Game</li><li>Programming</li></ul>
           </div>
         </article>
@@ -84,7 +96,7 @@
           <img src="images/projects/vex.svg" alt="project image" width="400" height="250">
           <div class="project-info">
             <h3>VEX Robotics</h3>
-            <p>Robots I've built and programmed with VEX V5 and VEX IQ kits.</p>
+            <p>Building and programming VEX V5 and VEX IQ robots with the robotics club, from the first drive test to competition practice.</p>
             <ul class="tags"><li>VEX V5</li><li>VEX IQ</li><li>Teamwork</li></ul>
           </div>
         </article>
@@ -92,9 +104,9 @@
     </section>
 
     <section class="cta">
-      <h2>Working on something with robots, sensors or the web?</h2>
-      <p>I'd like to hear about it. I'm always up for joining a team or helping out.</p>
-      <a href="contact.html" class="btn">Send me a message</a>
+      <h2>Want to build something together?</h2>
+      <p>I'm open to group projects, hackathons, robotics teams and small website jobs.</p>
+      <a href="contact.html" class="btn">Say hello</a>
     </section>
   </main>
 

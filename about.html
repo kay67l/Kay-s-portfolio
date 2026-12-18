@@ -6,7 +6,7 @@
   <title>Kwaku Twimasi | About</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -20,7 +20,7 @@
         <li><a href="contact.html">Contact</a></li>
       </ul>
       <div class="nav-buttons">
-        <button class="theme-toggle" id="theme-toggle" aria-label="Switch to dark mode">Dark</button>
+        <button class="theme-toggle" id="theme-toggle" aria-label="Switch to dark mode">🌙</button>
         <button class="menu-toggle" id="menu-toggle" aria-label="Open menu">&#9776;</button>
       </div>
     </nav>
@@ -56,7 +56,7 @@
     <section>
       <h2>Skills</h2>
       <div class="skills-grid">
-        <div>
+        <div class="card">
           <h3>Front end</h3>
           <ul class="skill-list">
             <li>HTML</li>
@@ -65,7 +65,7 @@
             <li>Responsive design</li>
           </ul>
         </div>
-        <div>
+        <div class="card">
           <h3>Programming</h3>
           <ul class="skill-list">
             <li>Python</li>
@@ -73,7 +73,7 @@
             <li>AI and machine learning (just started)</li>
           </ul>
         </div>
-        <div>
+        <div class="card">
           <h3>Robotics</h3>
           <ul class="skill-list">
             <li>Arduino</li>
@@ -101,22 +101,22 @@
         <li>
           <span class="timeline-date">Leadership</span>
           <h3>Trustee 1, Ashanti Regional SRC</h3>
-          <p>One of the four regional trustees. I also built the council's website, ashsrc.org.</p>
+          <p>Served on the regional student council and built and looked after its website, ashsrc.org.</p>
         </li>
         <li>
           <span class="timeline-date">Leadership</span>
           <h3>Senior Class Prefect</h3>
-          <p>Senior class prefect for my year group.</p>
+          <p>Represented my year group and helped keep things running smoothly in school.</p>
         </li>
         <li>
           <span class="timeline-date">SHS Form 1 to Form 2</span>
           <h3>Robotics Club and Cybersecurity Club</h3>
-          <p>Robots with Arduino, LEGO and VEX kits in one club, the basics of security in the other.</p>
+          <p>Building robots with Arduino, LEGO and VEX kits, and learning how to keep systems safe.</p>
         </li>
         <li>
           <span class="timeline-date">Volunteering</span>
           <h3>Volunteer, ACE Fair</h3>
-          <p>Volunteered with the team running the ACE Fair.</p>
+          <p>Helped the organisers run the fair and looked after visitors on the day.</p>
         </li>
         <li>
           <span class="timeline-date">JHS 1</span>
@@ -128,16 +128,22 @@
 
     <section>
       <h2>Outside of code</h2>
-      <div class="outside">
-        <p>
-          I enjoy sports and music. I'm also getting back into gaming after
-          about three years away because of schoolwork. I think it'll help my
-          speed and accuracy.
-        </p>
-        <p>
-          I read my Bible, and otherwise mostly non-fiction: books on skills,
-          maths and money. It's been a long time since I read a storybook.
-        </p>
+      <div class="card-grid">
+        <div class="card">
+          <div class="card-icon" aria-hidden="true">⚽</div>
+          <h3>Sports and music</h3>
+          <p>I enjoy playing and watching sports, and there is always music on while I work.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon" aria-hidden="true">🎮</div>
+          <h3>Gaming</h3>
+          <p>School kept me away for about three years. I'm getting back into it to sharpen my speed and accuracy.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon" aria-hidden="true">📚</div>
+          <h3>Reading</h3>
+          <p>My Bible, and non-fiction books on skills, maths and money.</p>
+        </div>
       </div>
     </section>
   </main>

@@ -6,7 +6,7 @@
   <title>Kwaku Twimasi | Projects</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -20,7 +20,7 @@
         <li><a href="contact.html">Contact</a></li>
       </ul>
       <div class="nav-buttons">
-        <button class="theme-toggle" id="theme-toggle" aria-label="Switch to dark mode">Dark</button>
+        <button class="theme-toggle" id="theme-toggle" aria-label="Switch to dark mode">🌙</button>
         <button class="menu-toggle" id="menu-toggle" aria-label="Open menu">&#9776;</button>
       </div>
     </nav>
@@ -37,64 +37,71 @@
     </section>
 
     <section class="projects">
+      <div class="filter-buttons" role="group" aria-label="Filter projects">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="robotics">Robotics</button>
+        <button class="filter-btn" data-filter="games">Games</button>
+      </div>
+
       <div class="card-grid">
-        <article class="card project-card">
-          <img src="images/projects/arsrc.jpg" alt="project image" width="400" height="250">
+        <article class="card project-card" data-category="web">
+          <img src="images/projects/arsrc.svg" alt="project image" width="400" height="250">
           <div class="project-info">
             <h2>ARSRC Website</h2>
-            <p>The website of the Ashanti Regional Students' Representative Council. I built it, and it's live at ashsrc.org.</p>
+            <p>The official website of the Ashanti Regional Student Representative Council. It is live and used by students across the region.</p>
             <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-            <p class="project-links"><a href="https://ashsrc.org">Visit ashsrc.org</a></p>
+            <p class="project-links"><a href="https://ashsrc.org">Visit ashsrc.org &rarr;</a></p>
           </div>
         </article>
-        <article class="card project-card">
+        <article class="card project-card" data-category="games">
           <img src="images/projects/alien.svg" alt="project image" width="400" height="250">
           <div class="project-info">
             <h2>Alien Game</h2>
-            <p>A game where you shoot down a fleet of aliens before they reach you. It's finished and on my GitHub.</p>
+            <p>A finished game where you fight off a fleet of aliens. Building it taught me game loops, collisions and keeping score.</p>
             <ul class="tags"><li>Game</li><li>Programming</li></ul>
-            <p class="project-links"><a href="https://github.com/kay67l">View code on GitHub</a></p>
+            <p class="project-links"><a href="https://github.com/kay67l">View code on GitHub &rarr;</a></p>
           </div>
         </article>
-        <article class="card project-card">
+        <article class="card project-card" data-category="robotics">
           <img src="images/projects/vex.svg" alt="project image" width="400" height="250">
           <div class="project-info">
             <h2>VEX Robotics</h2>
-            <p>Robots I've built and programmed with VEX V5 and VEX IQ kits.</p>
+            <p>Building and programming VEX V5 and VEX IQ robots with the robotics club, from the first drive test to competition practice.</p>
             <ul class="tags"><li>VEX V5</li><li>VEX IQ</li><li>Teamwork</li></ul>
           </div>
         </article>
-        <article class="card project-card">
+        <article class="card project-card" data-category="robotics">
           <img src="images/projects/lego.svg" alt="project image" width="400" height="250">
           <div class="project-info">
             <h2>LEGO EV3 and Spike Robots</h2>
-            <p>Robots built with LEGO Mindstorms EV3 and Spike Prime kits.</p>
+            <p>Robots built with LEGO Mindstorms EV3 and Spike Prime kits, programmed to move, sense and react.</p>
             <ul class="tags"><li>EV3</li><li>Spike Prime</li><li>Sensors</li></ul>
           </div>
         </article>
-        <article class="card project-card">
+        <article class="card project-card" data-category="robotics">
           <img src="images/projects/arduino.svg" alt="project image" width="400" height="250">
           <div class="project-info">
             <h2>Arduino Projects</h2>
-            <p>Small circuits with LEDs, buttons and sensors, and the code to run them.</p>
+            <p>Circuits with LEDs, buttons and sensors on an Arduino board, plus the code that brings them to life.</p>
             <ul class="tags"><li>Arduino</li><li>C++</li><li>Circuits</li></ul>
           </div>
         </article>
-        <article class="card project-card">
+        <article class="card project-card" data-category="robotics">
           <img src="images/projects/peekaboo.svg" alt="project image" width="400" height="250">
           <div class="project-info">
             <h2>ESP32 Peekaboo (coming soon)</h2>
-            <p>My next big project. A hub, a transmitter and a receiver (all ESP32 boards) watch how a person disturbs the Wi-Fi signal, and machine learning works out where they are in the room, even through a wall.</p>
+            <p>My next big project: ESP32 boards act as a hub, a transmitter and a receiver. They pick up how a person disturbs the Wi-Fi signal, and machine learning works out where that person is in the room, even through a wall.</p>
             <ul class="tags"><li>ESP32</li><li>Wi-Fi sensing</li><li>Machine learning</li></ul>
           </div>
         </article>
-        <article class="card project-card">
+        <article class="card project-card" data-category="web">
           <img src="images/projects/portfolio.svg" alt="project image" width="400" height="250">
           <div class="project-info">
             <h2>This Portfolio</h2>
-            <p>This site. Plain HTML, CSS and JavaScript, built for my web design capstone.</p>
+            <p>The site you are looking at, built step by step with plain HTML, CSS and JavaScript for my web design capstone.</p>
             <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-            <p class="project-links"><a href="https://github.com/kay67l">View code on GitHub</a></p>
+            <p class="project-links"><a href="https://github.com/kay67l">View code on GitHub &rarr;</a></p>
           </div>
         </article>
       </div>
