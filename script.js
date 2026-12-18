@@ -8,6 +8,11 @@ const navLinks = document.getElementById("nav-links");
 
 menuToggle.addEventListener("click", function () {
   navLinks.classList.toggle("open");
+
+  // Tell screen readers if the menu is open or closed
+  const isOpen = navLinks.classList.contains("open");
+  menuToggle.setAttribute("aria-expanded", isOpen);
+  menuToggle.setAttribute("aria-label", isOpen ? "Close menu" : "Open menu");
 });
 
 // ---------- 2. Dark mode ----------
@@ -64,8 +69,10 @@ filterButtons.forEach(function (button) {
     // Highlight the button that was clicked
     filterButtons.forEach(function (btn) {
       btn.classList.remove("active");
+      btn.setAttribute("aria-pressed", "false");
     });
     button.classList.add("active");
+    button.setAttribute("aria-pressed", "true");
 
     // Show the cards that match, hide the rest
     projectCards.forEach(function (card) {
@@ -76,4 +83,119 @@ filterButtons.forEach(function (button) {
       }
     });
   });
+});
+
+// ---------- 4. Contact form check (contact page) ----------
+const contactForm = document.getElementById("contact-form");
+
+function showError(input, message) {
+  input.classList.add("invalid");
+  document.getElementById(input.id + "-error").textContent = message;
+}
+
+function clearError(input) {
+  input.classList.remove("invalid");
+  document.getElementById(input.id + "-error").textContent = "";
+}
+
+if (contactForm) {
+  contactForm.addEventListener("submit", function (event) {
+    event.preventDefault(); // stop the page from reloading
+
+    const nameInput = document.getElementById("name");
+    const emailInput = document.getElementById("email");
+    const messageInput = document.getElementById("message");
+    const formStatus = document.getElementById("form-status");
+    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    let isValid = true;
+
+    clearError(nameInput);
+    clearError(emailInput);
+    clearError(messageInput);
+    formStatus.textContent = "";
+
+    if (nameInput.value.trim().length < 2) {
+      showError(nameInput, "Please enter your name.");
+      isValid = false;
+    }
+
+    if (!emailPattern.test(emailInput.value.trim())) {
+      showError(emailInput, "Please enter a valid email address.");
+      isValid = false;
+    }
+
+    if (messageInput.value.trim().length < 10) {
+      showError(messageInput, "Your message should be at least 10 characters.");
+      isValid = false;
+    }
+
+    if (isValid) {
+      formStatus.textContent =
+        "Thanks, " + nameInput.value.trim() + "! Your message was sent. I'll reply soon.";
+      contactForm.reset();
+    }
+  });
+}
+
+// ---------- 5. Typing effect (home page) ----------
+const typedRole = document.getElementById("typed-role");
+const roles = [
+  "computer engineering student",
+  "web developer",
+  "robotics builder",
+  "curious learner",
+];
+let roleIndex = 0;
+let charIndex = roles[0].length;
+let isDeleting = true;
+
+function typeRole() {
+  const currentRole = roles[roleIndex];
+
+  if (isDeleting) {
+    charIndex--;
+  } else {
+    charIndex++;
+  }
+
+  typedRole.textContent = currentRole.slice(0, charIndex);
+
+  let delay = isDeleting ? 50 : 100;
+
+  if (!isDeleting && charIndex === currentRole.length) {
+    // Finished typing: wait, then start deleting
+    isDeleting = true;
+    delay = 1800;
+  } else if (isDeleting && charIndex === 0) {
+    // Finished deleting: move to the next role
+    isDeleting = false;
+    roleIndex = (roleIndex + 1) % roles.length;
+    delay = 400;
+  }
+
+  setTimeout(typeRole, delay);
+}
+
+// Skip the animation if the visitor prefers less motion
+const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+if (typedRole && !reduceMotion) {
+  setTimeout(typeRole, 2000);
+}
+
+// ---------- 6. Footer year and back to top button ----------
+document.getElementById("year").textContent = new Date().getFullYear();
+
+const backToTop = document.getElementById("back-to-top");
+
+window.addEventListener("scroll", function () {
+  if (window.scrollY > 400) {
+    backToTop.classList.add("show");
+  } else {
+    backToTop.classList.remove("show");
+  }
+});
+
+backToTop.addEventListener("click", function () {
+  window.scrollTo({ top: 0, behavior: "smooth" });
 });

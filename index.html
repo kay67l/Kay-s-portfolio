@@ -3,36 +3,39 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kwaku Twimasi (KT) is a first-year computer engineering student at KNUST in Kumasi, Ghana, who builds websites and robots.">
   <title>Kwaku Twimasi | Home</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <a href="#main" class="skip-link">Skip to main content</a>
   <header class="site-header">
     <nav>
       <a href="index.html" class="logo">KT<span>.dev</span></a>
       <ul class="nav-links" id="nav-links">
-        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="index.html" class="active" aria-current="page">Home</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="projects.html">Projects</a></li>
         <li><a href="contact.html">Contact</a></li>
       </ul>
       <div class="nav-buttons">
         <button class="theme-toggle" id="theme-toggle" aria-label="Switch to dark mode">🌙</button>
-        <button class="menu-toggle" id="menu-toggle" aria-label="Open menu">&#9776;</button>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">&#9776;</button>
       </div>
     </nav>
   </header>
 
-  <main>
+  <main id="main">
     <section class="hero">
       <div class="hero-text">
         <p class="hero-greeting">Hello there, I'm</p>
         <h1>Kwaku Twimasi</h1>
         <p class="hero-nickname">but you can call me KT</p>
-        <p class="hero-role">A <span>computer engineering student</span></p>
+        <p class="hero-role">A <span id="typed-role">computer engineering student</span></p>
         <p>
           I'm a first-year Computer Engineering student at KNUST in Kumasi,
           Ghana. I'm curious by nature and I love exploring new ideas and new
@@ -77,7 +80,7 @@
       </div>
       <div class="card-grid">
         <article class="card project-card">
-          <img src="images/projects/arsrc.svg" alt="project image" width="400" height="250">
+          <img src="images/projects/arsrc.svg" alt="Drawing of a website window with the ARSRC banner and three news cards" width="400" height="250">
           <div class="project-info">
             <h3>ARSRC Website</h3>
             <p>The official website of the Ashanti Regional Student Representative Council. It is live and used by students across the region.</p>
@@ -85,7 +88,7 @@
           </div>
         </article>
         <article class="card project-card">
-          <img src="images/projects/alien.svg" alt="project image" width="400" height="250">
+          <img src="images/projects/alien.svg" alt="Drawing of a small blue spaceship firing at rows of aliens" width="400" height="250">
           <div class="project-info">
             <h3>Alien Game</h3>
             <p>A finished game where you fight off a fleet of aliens. Building it taught me game loops, collisions and keeping score.</p>
@@ -93,7 +96,7 @@
           </div>
         </article>
         <article class="card project-card">
-          <img src="images/projects/vex.svg" alt="project image" width="400" height="250">
+          <img src="images/projects/vex.svg" alt="Drawing of a blue VEX robot with wheels and a lifting arm" width="400" height="250">
           <div class="project-info">
             <h3>VEX Robotics</h3>
             <p>Building and programming VEX V5 and VEX IQ robots with the robotics club, from the first drive test to competition practice.</p>
@@ -111,13 +114,15 @@
   </main>
 
   <footer class="site-footer">
-    <p>&copy; 2026 Kwaku Twimasi. Built with HTML, CSS and JavaScript.</p>
+    <p>&copy; <span id="year">2026</span> Kwaku Twimasi. Built with HTML, CSS and JavaScript.</p>
     <ul class="footer-links">
       <li><a href="https://github.com/kay67l">GitHub</a></li>
       <li><a href="https://www.linkedin.com/">LinkedIn</a></li>
       <li><a href="contact.html">Contact</a></li>
     </ul>
   </footer>
+
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">&uarr;</button>
 
   <script src="script.js"></script>
 </body>
