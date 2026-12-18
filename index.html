@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kwaku Twimasi | Home</title>
+  <title>Kwaku | Home</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="site-header">
     <nav>
-      <a href="index.html" class="logo">KT<span>.dev</span></a>
+      <a href="index.html" class="logo">kwaku<span>.dev</span></a>
       <ul class="nav-links">
         <li><a href="index.html" class="active">Home</a></li>
         <li><a href="about.html">About</a></li>
@@ -25,74 +25,90 @@
   <main>
     <section class="hero">
       <div class="hero-text">
-        <h1>Kwaku Twimasi</h1>
-        <p class="hero-nickname">Most people call me KT.</p>
+        <p class="hero-greeting">Hello there, I'm</p>
+        <h1>Kwaku</h1>
+        <p class="hero-role">A <span>computer engineering student</span></p>
         <p>
-          First-year Computer Engineering student at KNUST in Kumasi. I built
-          the website for the Ashanti Regional SRC, I've programmed robots with
-          Arduino, LEGO and VEX kits, and next I'm learning machine learning
-          for a Wi-Fi sensing project.
+          I'm a first-year student at KNUST in Kumasi, Ghana. I like building
+          things for the web and tinkering with electronics. This site is where
+          I keep the projects I make while I learn.
         </p>
         <div class="hero-buttons">
-          <a href="projects.html" class="btn">See what I've built</a>
-          <a href="contact.html" class="btn btn-outline">Send me a message</a>
+          <a href="projects.html" class="btn">See my projects</a>
+          <a href="contact.html" class="btn btn-outline">Get in touch</a>
         </div>
       </div>
       <div class="hero-image">
-        <img src="images/profile.jpg" alt="Kwaku Twimasi smiling, wearing glasses, a navy pinstripe suit and a white shirt" width="320" height="320">
+        <img src="images/avatar.svg" alt="Cartoon drawing of Kwaku smiling, wearing a blue shirt" width="320" height="320">
       </div>
     </section>
 
-    <section class="now">
-      <h2>Right now</h2>
-      <p class="now-date">December 2026</p>
-      <ul class="now-list">
-        <li>Planning ESP32 Peekaboo with my team: finding where someone is in a room from how they disturb the Wi-Fi signal.</li>
-        <li>Learning machine learning so we can actually build it.</li>
-        <li>Getting through first year at KNUST. This site is my web design capstone.</li>
-        <li>Getting back into gaming after about three years away.</li>
-      </ul>
+    <section class="highlights">
+      <h2>What I'm up to</h2>
+      <div class="card-grid">
+        <div class="card">
+          <div class="card-icon" aria-hidden="true">💻</div>
+          <h3>Learning</h3>
+          <p>Getting better at JavaScript, Git and responsive design, one small project at a time.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon" aria-hidden="true">🔧</div>
+          <h3>Building</h3>
+          <p>Wiring up Arduino circuits in the lab and writing the code that makes them work.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon" aria-hidden="true">🎯</div>
+          <h3>Next goal</h3>
+          <p>Build a full web app with a back end, and land my first internship.</p>
+        </div>
+      </div>
     </section>
 
     <section class="featured">
       <div class="section-header">
         <h2>Featured projects</h2>
-        <a href="projects.html">All projects</a>
+        <a href="projects.html">See all projects &rarr;</a>
       </div>
       <div class="card-grid">
         <article class="card project-card">
-          <img src="images/projects/arsrc.jpg" alt="project image" width="400" height="250">
+          <img src="images/projects/cafe.svg" alt="project image" width="400" height="250">
           <div class="project-info">
-            <h3>ARSRC Website</h3>
-            <p>The website of the Ashanti Regional Students' Representative Council. I built it, and it's live at ashsrc.org.</p>
+            <h3>Akwaaba Café Website</h3>
+            <p>A three-page website for a made-up café in Kumasi, with a menu filter and a booking form.</p>
             <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
           </div>
         </article>
         <article class="card project-card">
-          <img src="images/projects/alien.svg" alt="project image" width="400" height="250">
+          <img src="images/projects/weather.svg" alt="project image" width="400" height="250">
           <div class="project-info">
-            <h3>Alien Game</h3>
-            <p>A game where you shoot down a fleet of aliens before they reach you. It's finished and on my GitHub.</p>
-            <ul class="tags"><li>Game</li><li>Programming</li></ul>
+            <h3>Weather Check</h3>
+            <p>Type in a city and see the weather right now. My first time using fetch() with a free weather API.</p>
+            <ul class="tags"><li>JavaScript</li><li>API</li><li>CSS</li></ul>
           </div>
         </article>
         <article class="card project-card">
-          <img src="images/projects/vex.svg" alt="project image" width="400" height="250">
+          <img src="images/projects/traffic.svg" alt="project image" width="400" height="250">
           <div class="project-info">
-            <h3>VEX Robotics</h3>
-            <p>Robots I've built and programmed with VEX V5 and VEX IQ kits.</p>
-            <ul class="tags"><li>VEX V5</li><li>VEX IQ</li><li>Teamwork</li></ul>
+            <h3>Arduino Traffic Lights</h3>
+            <p>Three LEDs and a push button on an Arduino Uno that copy a real pedestrian crossing.</p>
+            <ul class="tags"><li>Arduino</li><li>C++</li><li>Circuits</li></ul>
           </div>
         </article>
       </div>
     </section>
+
+    <section class="cta">
+      <h2>Want to build something together?</h2>
+      <p>I'm open to group projects, hackathons and small website jobs.</p>
+      <a href="contact.html" class="btn">Say hello</a>
+    </section>
   </main>
 
   <footer class="site-footer">
-    <p>&copy; 2026 Kwaku Twimasi. Built with HTML, CSS and JavaScript.</p>
+    <p>&copy; 2026 Kwaku. Built with HTML, CSS and JavaScript.</p>
     <ul class="footer-links">
       <li><a href="https://github.com/kay67l">GitHub</a></li>
-      <li><a href="https://www.linkedin.com/">LinkedIn</a></li>
+      <li><a href="mailto:kwaku@example.com">Email</a></li>
       <li><a href="contact.html">Contact</a></li>
     </ul>
   </footer>

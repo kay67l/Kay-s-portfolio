@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="400" height="250">
+  <rect width="400" height="250" fill="#0b1f3a"/>
+  <g stroke="#1e3a8a" stroke-width="1">
+    <path d="M0 50 H400 M0 100 H400 M0 150 H400 M0 200 H400 M50 0 V250 M100 0 V250 M150 0 V250 M200 0 V250 M250 0 V250 M300 0 V250 M350 0 V250"/>
+  </g>
+  <rect x="60" y="40" width="80" height="170" rx="14" fill="#1e293b" stroke="#3b82f6" stroke-width="3"/>
+  <circle cx="100" cy="80" r="20" fill="#ef4444"/>
+  <circle cx="100" cy="125" r="20" fill="#78350f"/>
+  <circle cx="100" cy="170" r="20" fill="#14532d"/>
+  <rect x="200" y="70" width="150" height="100" rx="8" fill="#1d4ed8"/>
+  <rect x="215" y="85" width="40" height="30" rx="3" fill="#0b1f3a"/>
+  <g fill="#93c5fd"><rect x="270" y="80" width="6" height="12"/><rect x="284" y="80" width="6" height="12"/><rect x="298" y="80" width="6" height="12"/><rect x="312" y="80" width="6" height="12"/><rect x="326" y="80" width="6" height="12"/></g>
+  <path d="M140 80 C170 80 170 100 200 100 M140 125 C170 125 170 120 200 120 M140 170 C175 170 170 140 200 140" stroke="#38bdf8" stroke-width="4" fill="none"/>
+</svg>

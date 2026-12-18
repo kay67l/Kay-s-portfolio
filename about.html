@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kwaku Twimasi | About</title>
+  <title>Kwaku | About</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="site-header">
     <nav>
-      <a href="index.html" class="logo">KT<span>.dev</span></a>
+      <a href="index.html" class="logo">kwaku<span>.dev</span></a>
       <ul class="nav-links">
         <li><a href="index.html">Home</a></li>
         <li><a href="about.html" class="active">About</a></li>
@@ -24,27 +24,18 @@
 
   <main>
     <section class="about-intro">
-      <img src="images/profile.jpg" alt="Kwaku Twimasi in a navy suit" width="220" height="220">
+      <img src="images/avatar.svg" alt="Cartoon drawing of Kwaku" width="220" height="220">
       <div>
         <h1>About me</h1>
         <p>
-          Hi! I'm Kwaku Twimasi, but most people call me KT. I'm a first-year
-          Computer Engineering student at KNUST in Kumasi. I taught myself
-          Python and HTML from YouTube courses.
+          Hi! I'm Kwaku, a first-year Computer Engineering student at KNUST.
+          I got into coding in senior high school when I tried to make a
+          website for my class and could not stop changing the colours.
         </p>
         <p>
-          I wrote my first code in JHS 1, starting with HTML and Python and
-          then moving on to CSS and JavaScript. I stopped for a while because
-          I thought simple coding would soon be easy for computers to do on
-          their own (looking at AI today, I was not far off!). Now I'm back,
-          and machine learning is next on my list.
-        </p>
-        <p>
-          I'm curious about almost everything, so I like to try new fields.
-          So far that means websites, games, robots (Arduino, LEGO EV3, Spike,
-          VEX V5 and VEX IQ) and, more recently, AI. I'm still deciding where
-          I'm headed, maybe AI, maybe systems engineering, and I'm enjoying
-          finding out.
+          These days I split my time between web development and electronics.
+          I love the moment when a page finally lines up on a phone screen, or
+          when an LED blinks exactly the way I told it to.
         </p>
       </div>
     </section>
@@ -52,7 +43,7 @@
     <section>
       <h2>Skills</h2>
       <div class="skills-grid">
-        <div>
+        <div class="card">
           <h3>Front end</h3>
           <ul class="skill-list">
             <li>HTML</li>
@@ -61,21 +52,21 @@
             <li>Responsive design</li>
           </ul>
         </div>
-        <div>
+        <div class="card">
           <h3>Programming</h3>
           <ul class="skill-list">
             <li>Python</li>
+            <li>C++ for Arduino</li>
             <li>Git and GitHub</li>
-            <li>AI and machine learning (just started)</li>
           </ul>
         </div>
-        <div>
-          <h3>Robotics</h3>
+        <div class="card">
+          <h3>Hardware</h3>
           <ul class="skill-list">
-            <li>Arduino</li>
-            <li>LEGO EV3 and Spike</li>
-            <li>VEX V5 and VEX IQ</li>
-            <li>Sensors and motors</li>
+            <li>Arduino Uno</li>
+            <li>Breadboard circuits</li>
+            <li>Sensors</li>
+            <li>Soldering</li>
           </ul>
         </div>
       </div>
@@ -90,44 +81,50 @@
           <p>Learning programming, circuits and engineering maths. This website is my web design capstone.</p>
         </li>
         <li>
-          <span class="timeline-date">Award</span>
-          <h3>Most Outstanding SRC Executive</h3>
-          <p>Recognised as the most outstanding executive of the Ashanti Regional Student Representative Council.</p>
+          <span class="timeline-date">2026</span>
+          <h3>Akwaaba Café website</h3>
+          <p>My first multi-page website, made for a class assignment.</p>
         </li>
         <li>
-          <span class="timeline-date">Leadership</span>
-          <h3>Trustee 1, Ashanti Regional SRC</h3>
-          <p>One of the four regional trustees. I also built the council's website, ashsrc.org.</p>
+          <span class="timeline-date">2025</span>
+          <h3>Finished senior high school</h3>
+          <p>Studied General Science and joined the ICT club.</p>
         </li>
         <li>
-          <span class="timeline-date">Leadership</span>
-          <h3>Senior Class Prefect</h3>
-          <p>Senior class prefect for my year group.</p>
-        </li>
-        <li>
-          <span class="timeline-date">SHS Form 1 to Form 2</span>
-          <h3>Robotics Club and Cybersecurity Club</h3>
-          <p>Robots with Arduino, LEGO and VEX kits in one club, the basics of security in the other.</p>
-        </li>
-        <li>
-          <span class="timeline-date">Volunteering</span>
-          <h3>Volunteer, ACE Fair</h3>
-          <p>Volunteered with the team running the ACE Fair.</p>
-        </li>
-        <li>
-          <span class="timeline-date">JHS 1</span>
-          <h3>Wrote my first code</h3>
-          <p>Started with HTML and Python from YouTube, then learned CSS and JavaScript.</p>
+          <span class="timeline-date">2024</span>
+          <h3>My first line of HTML</h3>
+          <p>A very colourful page about my favourite football team.</p>
         </li>
       </ol>
+    </section>
+
+    <section>
+      <h2>Outside of code</h2>
+      <div class="card-grid">
+        <div class="card">
+          <div class="card-icon" aria-hidden="true">⚽</div>
+          <h3>Football</h3>
+          <p>I play with friends on the weekends and never miss a big match.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon" aria-hidden="true">🎧</div>
+          <h3>Music</h3>
+          <p>Afrobeats and highlife are always playing while I code.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon" aria-hidden="true">📺</div>
+          <h3>Tech videos</h3>
+          <p>I watch coding tutorials and gadget reviews to pick up new ideas.</p>
+        </div>
+      </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <p>&copy; 2026 Kwaku Twimasi. Built with HTML, CSS and JavaScript.</p>
+    <p>&copy; 2026 Kwaku. Built with HTML, CSS and JavaScript.</p>
     <ul class="footer-links">
       <li><a href="https://github.com/kay67l">GitHub</a></li>
-      <li><a href="https://www.linkedin.com/">LinkedIn</a></li>
+      <li><a href="mailto:kwaku@example.com">Email</a></li>
       <li><a href="contact.html">Contact</a></li>
     </ul>
   </footer>

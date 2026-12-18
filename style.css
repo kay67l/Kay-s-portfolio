@@ -1,4 +1,8 @@
-/* Colours and basics */
+/* =============================================
+   Kwaku's Portfolio - style.css
+   ============================================= */
+
+/* ---------- 1. Colours and basics ---------- */
 :root {
   --navy: #0b1f3a;
   --blue: #1d4ed8;
@@ -13,8 +17,8 @@
   --bg: #f8fbff;
   --card: #ffffff;
   --border: #dbe4f0;
-  --shadow: 0 2px 6px rgba(11, 31, 58, 0.06);
-  --radius: 10px;
+  --shadow: 0 6px 20px rgba(11, 31, 58, 0.08);
+  --radius: 14px;
 }
 
 * {
@@ -23,9 +27,8 @@
 
 body {
   margin: 0;
-  font-family: "Source Sans 3", Arial, sans-serif;
-  font-size: 1.08rem;
-  line-height: 1.65;
+  font-family: "Poppins", Arial, sans-serif;
+  line-height: 1.7;
   color: var(--text);
   background-color: var(--bg);
 }
@@ -34,18 +37,24 @@ h1,
 h2,
 h3 {
   color: var(--heading);
-  font-family: "Archivo", Arial, sans-serif;
-  line-height: 1.2;
+  line-height: 1.25;
   margin-top: 0;
 }
 
-h1 {
-  font-weight: 800;
-  letter-spacing: -0.02em;
+h2 {
+  font-size: 1.8rem;
 }
 
-h2 {
-  font-size: 1.7rem;
+/* Little blue line under section headings */
+main section > h2::after,
+.section-header h2::after {
+  content: "";
+  display: block;
+  width: 50px;
+  height: 4px;
+  margin-top: 10px;
+  border-radius: 2px;
+  background-color: var(--sky);
 }
 
 a {
@@ -72,12 +81,12 @@ section {
   display: inline-block;
   padding: 12px 26px;
   border: 2px solid var(--blue);
-  border-radius: 6px;
+  border-radius: 30px;
   background-color: var(--blue);
   color: #ffffff;
   font-family: inherit;
   font-size: 1rem;
-  font-weight: 600;
+  font-weight: 500;
   text-decoration: none;
   cursor: pointer;
 }
@@ -99,7 +108,7 @@ section {
   color: #ffffff;
 }
 
-/* Header and navigation */
+/* ---------- 2. Header and navigation ---------- */
 .site-header {
   position: sticky;
   top: 0;
@@ -120,9 +129,8 @@ section {
 }
 
 .logo {
-  font-family: "Archivo", Arial, sans-serif;
-  font-size: 1.35rem;
-  font-weight: 800;
+  font-size: 1.4rem;
+  font-weight: 700;
   color: var(--heading);
   text-decoration: none;
 }
@@ -136,27 +144,28 @@ section {
   margin: 0;
   padding: 0;
   display: flex;
-  gap: 26px;
+  gap: 8px;
 }
 
 .nav-links a {
-  padding: 6px 0;
-  border-bottom: 2px solid transparent;
+  padding: 8px 16px;
+  border-radius: 20px;
   color: var(--text);
-  font-weight: 600;
+  font-weight: 500;
   text-decoration: none;
 }
 
 .nav-links a:hover {
+  background-color: var(--blue-pale);
   color: var(--link);
 }
 
 .nav-links a.active {
-  border-bottom-color: var(--blue);
-  color: var(--heading);
+  background-color: var(--blue);
+  color: #ffffff;
 }
 
-/* Home page */
+/* ---------- 3. Home page ---------- */
 .hero {
   display: flex;
   align-items: center;
@@ -168,19 +177,26 @@ section {
   flex: 1;
 }
 
-.hero h1 {
+.hero-greeting {
   margin: 0;
-  font-size: 3.6rem;
+  color: var(--blue-mid);
+  font-weight: 600;
 }
 
-.hero-nickname {
-  margin: 0 0 18px;
+.hero h1 {
+  margin: 5px 0 10px;
+  font-size: 3.4rem;
+}
+
+.hero-role {
+  margin-top: 0;
   color: var(--text-light);
-  font-size: 1.2rem;
+  font-size: 1.25rem;
 }
 
-.hero-text p {
-  max-width: 560px;
+.hero-role span {
+  color: var(--link);
+  font-weight: 600;
 }
 
 .hero-buttons {
@@ -191,16 +207,18 @@ section {
 }
 
 .hero-image {
-  flex: 0 0 300px;
+  flex: 0 0 320px;
 }
 
 .hero-image img {
   display: block;
   width: 100%;
-  border-radius: var(--radius);
+  border: 8px solid var(--card);
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px var(--sky), var(--shadow);
 }
 
-/* Cards and grids */
+/* ---------- 4. Cards and grids ---------- */
 .card-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -219,20 +237,15 @@ section {
   margin-bottom: 0;
 }
 
-/* "Right now" list on the home page */
-.now-date {
-  margin-top: -10px;
-  color: var(--text-light);
-  font-size: 0.95rem;
-}
-
-.now-list {
-  max-width: 700px;
-  padding-left: 20px;
-}
-
-.now-list li {
-  margin-bottom: 8px;
+.card-icon {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  margin-bottom: 14px;
+  border-radius: 12px;
+  background-color: var(--blue-pale);
+  font-size: 1.8rem;
 }
 
 .section-header {
@@ -290,11 +303,18 @@ section {
   list-style: none;
   display: flex;
   flex-wrap: wrap;
-  gap: 4px 14px;
+  gap: 8px;
   margin: auto 0 0;
-  padding: 12px 0 0;
-  color: var(--text-light);
-  font-size: 0.9rem;
+  padding: 15px 0 0;
+}
+
+.tags li {
+  padding: 3px 12px;
+  border-radius: 20px;
+  background-color: var(--blue-pale);
+  color: var(--link);
+  font-size: 0.8rem;
+  font-weight: 500;
 }
 
 .project-links {
@@ -321,7 +341,174 @@ section {
   padding-bottom: 70px;
 }
 
-/* Footer */
+/* ---------- 5. About page ---------- */
+.about-intro {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  padding-top: 60px;
+}
+
+.about-intro img {
+  width: 220px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.about-intro h1 {
+  font-size: 2.6rem;
+  margin-bottom: 10px;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.skill-list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+}
+
+.skill-list li {
+  padding: 4px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background-color: var(--blue-pale);
+  font-size: 0.9rem;
+}
+
+/* Timeline */
+.timeline {
+  list-style: none;
+  margin: 0 0 0 10px;
+  padding: 0;
+  border-left: 3px solid var(--blue-light);
+}
+
+.timeline li {
+  position: relative;
+  padding: 0 0 25px 28px;
+}
+
+.timeline li::before {
+  content: "";
+  position: absolute;
+  top: 5px;
+  left: -11px;
+  width: 19px;
+  height: 19px;
+  border: 4px solid var(--bg);
+  border-radius: 50%;
+  background-color: var(--blue-mid);
+}
+
+.timeline-date {
+  color: var(--blue-mid);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.timeline h3 {
+  margin: 2px 0 4px;
+}
+
+.timeline p {
+  margin: 0;
+}
+
+/* ---------- 6. Contact page ---------- */
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1fr 1.6fr;
+  align-items: start;
+  gap: 30px;
+  padding: 20px 0 70px;
+}
+
+.contact-info h2 {
+  font-size: 1.4rem;
+}
+
+.contact-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.contact-list li {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--heading);
+  font-weight: 500;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background-color: var(--bg);
+  color: var(--text);
+  font: inherit;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--blue-mid);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.25);
+}
+
+textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+/* Call to action box on the home page */
+.cta {
+  margin: 30px 0 70px;
+  padding: 50px 30px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, var(--blue), var(--sky));
+  color: #ffffff;
+  text-align: center;
+}
+
+.cta h2 {
+  color: #ffffff;
+}
+
+main .cta > h2::after {
+  margin: 10px auto 0;
+  background-color: #ffffff;
+}
+
+.cta .btn {
+  background-color: #ffffff;
+  border-color: #ffffff;
+  color: var(--blue);
+}
+
+/* ---------- 7. Footer ---------- */
 footer {
   padding: 30px 20px;
   text-align: center;
