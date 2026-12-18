@@ -156,6 +156,22 @@ section {
   color: var(--heading);
 }
 
+.nav-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.menu-toggle {
+  display: none;
+  padding: 2px 12px;
+  border: 2px solid var(--border);
+  border-radius: 8px;
+  background: none;
+  color: var(--heading);
+  font-size: 1.4rem;
+  cursor: pointer;
+}
+
 /* Home page */
 .hero {
   display: flex;
@@ -511,14 +527,26 @@ footer a {
 }
 
 @media (max-width: 768px) {
-  .site-header nav {
-    flex-direction: column;
-    gap: 10px;
+  .menu-toggle {
+    display: block;
   }
 
+  /* Hide the links until the menu button is pressed */
   .nav-links {
-    flex-wrap: wrap;
-    justify-content: center;
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    padding: 10px 20px 20px;
+    background-color: var(--card);
+    border-bottom: 1px solid var(--border);
+    box-shadow: var(--shadow);
+  }
+
+  .nav-links.open {
+    display: flex;
   }
 
   section {
